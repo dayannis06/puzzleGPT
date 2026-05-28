@@ -1,0 +1,14 @@
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/bin/Debug/net10.0/puzzleGPT
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/bin/Debug/net10.0/puzzleGPT.deps.json
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/bin/Debug/net10.0/puzzleGPT.runtimeconfig.json
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/bin/Debug/net10.0/puzzleGPT.dll
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/bin/Debug/net10.0/puzzleGPT.pdb
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/obj/Debug/net10.0/puzzleGPT.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/obj/Debug/net10.0/puzzleGPT.AssemblyInfoInputs.cache
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/obj/Debug/net10.0/puzzleGPT.AssemblyInfo.cs
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/obj/Debug/net10.0/puzzleGPT.csproj.CoreCompileInputs.cache
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/obj/Debug/net10.0/puzzleGPT.dll
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/obj/Debug/net10.0/refint/puzzleGPT.dll
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/obj/Debug/net10.0/puzzleGPT.pdb
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/obj/Debug/net10.0/puzzleGPT.genruntimeconfig.cache
+/Users/dduarte/Projects/IA Course May26/Lab2.2/GPT/puzzleGPT/obj/Debug/net10.0/ref/puzzleGPT.dll

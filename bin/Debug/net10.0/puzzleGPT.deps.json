@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "puzzleGPT/1.0.0": {
+        "runtime": {
+          "puzzleGPT.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "puzzleGPT/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
